@@ -1,0 +1,59 @@
+#info {
+  background-image: url(../assets/background/Background_Intro.png);
+  background-size: cover;
+  padding-top: 120px;
+  height: 100vh;
+}
+
+header {
+  position: relative;
+  margin: auto;
+  width: 680px;
+  margin-bottom: 80px;
+}
+
+#avatar {
+  width: 96px;
+  image-orientation: 1/1;
+  border-radius: 50%;
+  margin-bottom: 56px;
+  outline: 2px var(--red-color) solid;
+  outline-offset: 5px;
+}
+
+#avatar-code {
+  position: absolute;
+  right: 280px;
+  top: 70px;
+}
+
+#tags {
+  & li {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+  }
+
+  & ul {
+    display: flex;
+    padding: 8px 16px;
+    gap: 8px;
+    align-items: center;
+
+    & img {
+      width: 24px;
+    }
+  }
+}
+
+.tag-container {
+  background-color: var(--gray400);
+  border-radius: 999px;
+}
+
+#arrow-icon {
+  align-items: center;
+  position: absolute;
+  bottom: 40px;
+  margin-top: 94px;
+}
