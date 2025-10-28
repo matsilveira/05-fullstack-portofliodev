@@ -1,3 +1,5 @@
+/* section info */
+
 #info {
   background-image: url(../assets/background/Background_Intro.png);
   background-size: cover;
@@ -10,6 +12,10 @@ header {
   margin: auto;
   width: 680px;
   margin-bottom: 80px;
+
+  & p {
+    margin-top: 20px;
+  }
 }
 
 #avatar {
@@ -56,4 +62,57 @@ header {
   position: absolute;
   bottom: 40px;
   margin-top: 94px;
+}
+
+/* section projects */
+
+#projects {
+  background-color: var(--gray500);
+  padding: 72px 120px 144px;
+}
+
+/* services section */
+
+#services {
+  background-color: var(--gray600);
+  padding: 88px 120px 120px 120px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 330px 330px 330px;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+#grid-col {
+  background-color: var(--gray400);
+  width: 330px;
+  height: 280px;
+  padding: 12px;
+  border-radius: 12px;
+
+  & img {
+    border-radius: 8px;
+    max-width: 306px;
+    margin-bottom: 24px;
+  }
+
+  & #textblock {
+    text-align: start;
+    box-sizing: border-box;
+    display: block;
+    gap: 8px;
+    padding-inline: 4px;
+
+    & h3 {
+      font: var(--title-sm);
+      color: var(--gray100);
+    }
+
+    & p {
+      padding-top: 8px;
+    }
+  }
 }

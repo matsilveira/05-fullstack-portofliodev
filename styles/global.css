@@ -50,17 +50,36 @@ h2 {
   font: var(--subtitle);
   color: var(--gray200);
 
-  span {
+  /* span {
     color: var(--red-color);
-  }
+  } */
+}
+
+h3 {
+  font: var(--title-sm);
 }
 
 p {
   font: var(--text-sm);
   color: var(--gray300);
-  margin-top: 20px;
 }
 
 span {
   color: var(--gray200);
+  font: var(--text-md);
+}
+
+.red-span {
+  color: var(--red-color);
+  font: var(--subtitle);
+}
+
+.red-span-intro {
+  color: var(--red-color);
+  font: var(--subtitle);
+}
+
+.title {
+  font: var(--title-md);
+  color: var(--gray100);
 }
