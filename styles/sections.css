@@ -71,13 +71,6 @@ header {
   padding: 72px 120px 144px;
 }
 
-/* services section */
-
-#services {
-  background-color: var(--gray600);
-  padding: 88px 120px 120px 120px;
-}
-
 .grid {
   display: grid;
   grid-template-columns: 330px 330px 330px;
@@ -120,4 +113,34 @@ header {
 
 #grid-col:hover {
   border: 1.5px solid var(--gray300);
+}
+
+/* services section */
+
+#services {
+  background-color: var(--gray600);
+  padding: 88px 120px 120px 120px;
+}
+
+.grid-services {
+  display: grid;
+  grid-template-columns: 280px 280px 280px;
+  gap: 24px;
+  justify-content: center;
+}
+
+.grid-container {
+  border: 2px solid var(--gray500);
+  padding: 20px;
+  text-align: start;
+  border-radius: 12px;
+
+  & h3 {
+    font: var(--title-sm);
+    color: var(--gray100);
+  }
+
+  & p {
+    padding-top: 8px;
+  }
 }
