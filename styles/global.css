@@ -79,6 +79,11 @@ span {
   font: var(--subtitle);
 }
 
+.purple-span {
+  color: var(--purple-color);
+  font: var(--subtitle);
+}
+
 .title {
   font: var(--title-md);
   color: var(--gray100);

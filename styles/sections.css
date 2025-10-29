@@ -5,16 +5,16 @@
   background-size: cover;
   padding-top: 120px;
   height: 100vh;
-}
 
-header {
-  position: relative;
-  margin: auto;
-  width: 680px;
-  margin-bottom: 80px;
+  & header {
+    position: relative;
+    margin: auto;
+    width: 680px;
+    margin-bottom: 80px;
 
-  & p {
-    margin-top: 20px;
+    & p {
+      margin-top: 20px;
+    }
   }
 }
 
@@ -69,6 +69,10 @@ header {
 #projects {
   background-color: var(--gray500);
   padding: 72px 120px 144px;
+
+  & header {
+    margin-bottom: 56px;
+  }
 }
 
 .grid {
@@ -120,6 +124,10 @@ header {
 #services {
   background-color: var(--gray600);
   padding: 88px 120px 120px 120px;
+
+  & header {
+    margin-bottom: 56px;
+  }
 }
 
 .grid-services {
@@ -142,5 +150,58 @@ header {
 
   & p {
     padding-top: 8px;
+  }
+}
+
+/* contact section */
+
+#contact {
+  background-image: url(/assets/background/Background_Contacts.png);
+  background-size: cover;
+  height: 787px;
+  padding: 128px 120px 200px;
+  justify-content: center;
+  align-items: center;
+
+  & header {
+    margin-bottom: 48px;
+
+    & p {
+      margin-top: 8px;
+    }
+  }
+}
+
+#links {
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-content: center;
+  align-items: center;
+  width: 400px;
+  gap: 16px;
+}
+
+#links a {
+  display: flex;
+  position: relative;
+  gap: 12px;
+  background-color: var(--gray400);
+  border-radius: 8px;
+  padding: 20px;
+  align-items: center;
+  text-decoration: none;
+
+  & p {
+    font-size: 16px;
+    font-weight: medium;
+    line-height: 140%;
+    font-family: var(--font-family-title);
+    color: var(--gray200);
+  }
+
+  & .arrow {
+    position: absolute;
+    right: 20px;
   }
 }
