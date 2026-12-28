@@ -1,16 +1,16 @@
-# Portfólio Dev 👨‍💻
+# Dev Portfolio 👨‍💻
 
-Minha primeira página de portfólio, com apresentação, projetos em destaque, serviços e contato.
+My first portfolio page, with an introduction, featured projects, services and contact.
 
-Projeto 05 do curso Full Stack da Rocketseat, feito com HTML e CSS.
+Project 05 of Rocketseat's Full Stack course, built with HTML and CSS.
 
-<img src=".github/preview.png" alt="Portfólio Dev 👨‍💻" width="800">
+<img src=".github/preview.png" alt="Dev Portfolio 👨‍💻" width="800">
 
-## O que pratiquei
+## What I practiced
 
-- Grid e Flexbox
-- Variáveis CSS e classes utilitárias
+- Grid and Flexbox
+- CSS variables and utility classes
 
-## Como ver
+## How to view
 
-Baixe o repositório e rode com um servidor local (por exemplo, a extensão Live Server do VS Code). Abrindo o `index.html` direto, o estilo não carrega.
+Download the repository and run it with a local server (for example, the Live Server extension for VS Code). Opening `index.html` directly won't load the styles.
